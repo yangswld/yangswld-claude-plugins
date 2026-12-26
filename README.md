@@ -1,6 +1,6 @@
 # Claude Code Plugins
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 A collection of plugins for [Claude Code](https://code.claude.com/) by yang.jianrong.
 
@@ -40,4 +40,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC and its affiliates as defined in the license.
+[MIT + No Capture License (MITNC-1.1)](LICENSE) — source-available (not OSI open source); grants MIT-style rights to non-Excluded Parties and reserves rights against entities engaging in the capture or gating conduct defined in the license.
